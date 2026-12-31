@@ -2,7 +2,7 @@
 
 ## Visual Foundations
 
-- **No default muddy green:** Derive neutral tonal surfaces cleanly from the active theme hue (Warm Gold by default — warm parchment tones in Light, deep warm charcoal in Dark, true `#000000` in Black).
+- **No default muddy green:** Derive neutral tonal surfaces cleanly from the app’s active theme hue — subtle tinted surfaces in Light, rich tinted charcoal in Dark, true `#000000` in Black — rather than generic Material green/sage.
 - **Tonal elevation over borders:** Build visual hierarchy using M3 surface container roles (`surface` -> `surfaceContainerLow` -> `surfaceContainer` -> `surfaceContainerHigh` -> `surfaceContainerHighest`) rather than iOS hairline borders or drop shadows.
 - **Expressive shape hierarchy:**
   - Hero / summary cards: `borderRadius: 24–28`

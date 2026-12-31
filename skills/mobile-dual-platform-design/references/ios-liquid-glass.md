@@ -2,8 +2,8 @@
 
 ## Visual Foundations
 
-- **Canvas background:** Subtle theme-tinted off-white in Light (Warm Gold default `#FAF7F0`), rich tinted charcoal in Dark (`#181511`), pure `#000000` in Black (AMOLED).
-- **Cards & grouped lists:** Crisp `#FFFFFF` in Light (elevated dark surface in Dark/Black), `borderRadius: 20` with `borderCurve: "continuous"`, `StyleSheet.hairlineWidth` themed border, and subtle soft shadow (`0 5px 18px rgba(40, 26, 10, 0.045)`).
+- **Canvas background:** Subtle theme-tinted off-white in Light, rich theme-tinted charcoal in Dark, pure `#000000` in Black (AMOLED).
+- **Cards & grouped lists:** Crisp `#FFFFFF` in Light (elevated dark surface in Dark/Black), `borderRadius: 20` with `borderCurve: "continuous"`, `StyleSheet.hairlineWidth` themed border, and subtle soft shadow (`0 5px 18px rgba(0, 0, 0, 0.05)`).
 - **Dividers:** Inset hairline dividers inside one unified card container (inset past the leading icon/badge, never full-bleed across the badge).
 - **Liquid Glass floating controls:** Navigation circular buttons (`38–44pt`, `borderRadius: 999`), floating bottom toolbars, audio/action pills, and bottom sheets use native Liquid Glass / translucent blur material with crisp thin rim highlights.
 

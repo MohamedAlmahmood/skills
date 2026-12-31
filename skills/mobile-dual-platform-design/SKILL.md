@@ -3,7 +3,7 @@ name: mobile-dual-platform-design
 description: >-
   Opinionated dual-platform mobile design system for iOS (Apple Liquid Glass)
   and Android (Material 3 Expressive) with shared silky spring motion,
-  app-wide dynamic theming (Warm Gold default + custom accent propagation),
+  app-wide dynamic theming (Light / Dark / Black + full accent propagation),
   zero-flicker controls, and interactive preview-first workflow. Use when
   designing, redesigning, auditing, polishing, or implementing mobile UI
   screens and components for iOS and Android.
@@ -26,9 +26,9 @@ Build mobile apps that feel **unmistakably native on each OS** while sharing one
    - Respect Reduce Motion everywhere.
 
 3. **App-wide dynamic theming with zero leftover colors.**
-   - Default palette: **Warm Gold** (`#C97A18` swatch / `#8A5616` light primary / `#E5B472` dark primary on warm paper). No unrequested default green tint on Android or iOS.
-   - Support **Light**, **Dark**, and **Black (true `#000000` AMOLED)** looks across all curated presets and any custom color-wheel selection.
-   - Every element follows the active theme: primary buttons, switches, active indicators, badges, reading/progress highlights, **muted subtitles & captions**, card borders/tints, and decorative page accents — while keeping primary reading ink high-contrast and effortless on the eyes.
+   - Respect each app’s own chosen brand/accent palette (and optional user-selected presets or custom color wheel). Never force an unrequested muddy green tint on Android or leave hardcoded fallback colors behind.
+   - Support **Light**, **Dark**, and **Black (true `#000000` AMOLED)** looks across the app’s theme palette and any custom color selection.
+   - Every element follows the active theme: primary buttons, switches, active indicators, badges, highlights, **muted subtitles & captions**, card borders/tints, and decorative accents — while keeping primary reading ink high-contrast and effortless on the eyes.
    - Keep theme picking centralized in one Appearance / Theme Color sheet; do not scatter inline color dots on individual feature screens.
 
 4. **Uniform card backgrounds & finished geometry.**

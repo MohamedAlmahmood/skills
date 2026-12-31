@@ -4,7 +4,7 @@ Shared agent skills built to work seamlessly across **Codex**, **Claude**, and *
 
 ## Included Skills
 
-- **[mobile-dual-platform-design](./skills/mobile-dual-platform-design/SKILL.md)** — Native dual-platform mobile design system combining **Apple Liquid Glass (iOS)** and **Material 3 Expressive (Android)** with matched silky spring animations, app-wide dynamic theming (Warm Gold default + presets + custom color wheel in Light / Dark / Black), zero-flicker controls, and interactive preview-first workflow.
+- **[mobile-dual-platform-design](./skills/mobile-dual-platform-design/SKILL.md)** — Native dual-platform mobile design system combining **Apple Liquid Glass (iOS)** and **Material 3 Expressive (Android)** with matched silky spring animations, palette-agnostic app-wide dynamic theming (Light / Dark / Black), zero-flicker controls, and interactive preview-first workflow.
 
 ## Install
 
